@@ -1,0 +1,8 @@
+pyyaml==5.4.1
+darts
+numpy
+pandas
+matplotlib
+u8darts[torch]
+torch
+pytorch-lightning
